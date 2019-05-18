@@ -1,24 +1,50 @@
-# Blender
-## Install plugin AC3 in Blender
+# From flightgear model to the laser cutter / CNC machine
+In order to cut my MDF boards into panels of the Cessna Citation X cockpit, I had to follow this procedure:  
+ 1. Open the AC3 file with Blender  
+ 2. Export the cockpit into an SVG file  
+ 3. Fix and refine the drawing using Inkscape  
+ 4. Export the modules into  DXF files  
+ 5. Fix and refine the drawings using Cambam  
+ 6. Prepare the machining  
+ 7. Generate GCODE  
+ 8. Cut !
+
+## STEP 1 - Open the AC3 file with Blender
+[Blender](https://www.blender.org) is a free and open-source 3D computer graphics software.  
+
+### Install plugin AC3 in Blender
 Import-Export: AC3D (.ac) format  
-http://wiki.flightgear.org/Blender_AC3D_import_and_export  
-https://github.com/majic79/Blender-AC3D/tree/BL2.62  
+[Tutorial on Flightgeam.org wiki](http://wiki.flightgear.org/Blender_AC3D_import_and_export)  
+[AC3 plugin on Github](https://github.com/majic79/Blender-AC3D/tree/BL2.62)  
 
-## Export in SVG
+## STEP 2 - Export the cockpit into an SVG file
 Export to SVG after changing the view point normal to surface  
-https://blender.stackexchange.com/questions/15045/how-do-i-align-the-viewport-to-a-face-normal  
-https://www.youtube.com/watch?v=lOii2AZyt2k  
+[How do I align the viewport to a face normal?](https://blender.stackexchange.com/questions/15045/how-do-i-align-the-viewport-to-a-face-normal)  
+[Video Youtube](https://www.youtube.com/watch?v=lOii2AZyt2k)  
 
-# Inkscape
-## Engraving font
-https://www.evilmadscientist.com/2011/hershey-text-an-inkscape-extension-for-engraving-fonts/  
-This video explains that one should install EggBot extension. Don't to it. Simply unzip https://github.com/evil-mad/EggBot/releases/download/2.7.1/eggbot2.7.1_linux.zip and copy the content of the file extensions into ~/.config/inkscape/extensions/ (possible to keep structure and have a folder eggbot in extensions).  
-Then use Render > Hershey Text  
-In the screenshot below (from CamBam), LH GEN is written with Hershey Text, RESET and Off are not.  
+## STEP 3 - Fix and refine the drawing using Inkscape
+### Redraw the lines
+### Use engraving font for texts
+The texts should be written using [the extension Hershey Text](https://www.evilmadscientist.com/2011/hershey-text-an-inkscape-extension-for-engraving-fonts/) with provide an engraving font.  
+To install the extension, I have not installed EggBot as suggested but :
+ 1. unzipied [eggbot2.7.1_linux.zip](https://github.com/evil-mad/EggBot/releases/download/2.7.1/eggbot2.7.1_linux.zip)  
+ 2. copied the content of the folder extensions into ~/.config/inkscape/extensions/ (it is OK to keep the structure while extracting and have a folder eggbot in extensions).  
+ 3. Started Inkscape  
+ 4. Used Render > Hershey Text  
+
+In the screenshot below (from CamBam), *LH GEN* is written with Hershey Text but *RESET* and *Off* are not.  
 
 [[images/image14.png]]
 
-# Panel dimentions
+## STEP 4 - Export the modules into DXF files  
+## STEP 5 - Fix and refine the drawings using Cambam  
+Continuous line are often slip into several Polylines. It is good practice to join them with a tolerance of 0.1 mm in order to obtain just one polyline.
+## STEP 6 - Prepare the machining  
+## STEP 7 - Generate GCODE  
+## STEP 8 - Cut !
+
+
+# Panel dimensions
 I have measured using Inkscape 1403 x 452  mm  
 MDF panels of 1200x800x3 mm bought at Hjem og Fix (40 DKK)  
 The laser-cutter machine I can use can deal with 750x750 mm  
