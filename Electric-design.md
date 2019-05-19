@@ -15,25 +15,25 @@ The Pro Micro receives the values to display form the master ESP32 vie I2C.
 
 # Architecture
 ## The main board - [Overview on EasyEDA](https://easyeda.com/arnaud.dessein/CessnaCitationX_MainESP32)
-![Main board](https://image.easyeda.com/histories/7628719679894128ae6eaa743a7f1e7e.png | width=800)
+![Main board](https://image.easyeda.com/histories/7628719679894128ae6eaa743a7f1e7e.png)
 
 ## The pilot board - [Overview on EasyEDA](https://easyeda.com/arnaud.dessein/cessnacitationx_pilotboard)
-![Pilot board](https://image.easyeda.com/histories/1303b27b57a742ecba7c94e3f0c2dfaf.png | width=800)
+![Pilot board](https://image.easyeda.com/histories/1303b27b57a742ecba7c94e3f0c2dfaf.png)
 
 ## The copilot board - [Overview on EasyEDA](https://easyeda.com/arnaud.dessein/cessnacitationx_copilotboard)
 ![Copilot board](https://image.easyeda.com/histories/ffcce53339224ba8bd77f2dd7e9056c0.png)
 ![Copilot PCB](https://image.easyeda.com/histories/367ac23a22fe4a98aac45d19dad16633.png)
 
 ## The autopilot board - [Overview on EasyEDA](https://easyeda.com/arnaud.dessein/cessnacitationx_autopilot)
-![AP diag](https://image.easyeda.com/histories/917b309d725c421fa47abd116abbc973.png| width=800)
+![AP diag](https://image.easyeda.com/histories/917b309d725c421fa47abd116abbc973.png)
 ![AP PCB](https://image.easyeda.com/histories/c5539fca08c144fc8097a1c4f096140a.png)
 
 ## The autopilot font-panel  - [Overview on EasyEDA](https://easyeda.com/arnaud.dessein/cessnacitationx_ap_front)
-![AP front diag](https://image.easyeda.com/histories/e0df7eb012a64a4aa807cc20b3b47331.png | width=800)
+![AP front diag](https://image.easyeda.com/histories/e0df7eb012a64a4aa807cc20b3b47331.png)
 ![AP front PCB](https://image.easyeda.com/histories/807bc9d5edad43bba0ebf1163297100b.png)
 
 ## The APU - [Overview on EasyEDA](https://easyeda.com/arnaud.dessein/cessnacitationx_autopilot)
-![APU diag](https://image.easyeda.com/histories/6c3e2af034e8406aac63f046f377030a.png | width=800)
+![APU diag](https://image.easyeda.com/histories/6c3e2af034e8406aac63f046f377030a.png)
 
 ## The centre - [Overview on EasyEDA](https://easyeda.com/arnaud.dessein/cessnacitationx_center)
-![Center diag](https://image.easyeda.com/histories/06a904d6bcd64382bdad4a49099f61e0.png | width=800)
+![Center diag](https://image.easyeda.com/histories/06a904d6bcd64382bdad4a49099f61e0.png)
