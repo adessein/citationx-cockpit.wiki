@@ -16,9 +16,11 @@ The Pro Micro receives the values to display form the master ESP32 vie I2C.
 # Architecture
 ## The main board - [Overview on EasyEDA](https://easyeda.com/arnaud.dessein/CessnaCitationX_MainESP32)
 ![Main board](https://image.easyeda.com/histories/7628719679894128ae6eaa743a7f1e7e.png)
+![Main PCB](https://image.easyeda.com/histories/d7d3c80a52c745958e94a10e93038830.png)
 
 ## The pilot board - [Overview on EasyEDA](https://easyeda.com/arnaud.dessein/cessnacitationx_pilotboard)
 ![Pilot board](https://image.easyeda.com/histories/1303b27b57a742ecba7c94e3f0c2dfaf.png)
+![Pilot PCB](https://image.easyeda.com/histories/e094accda3f04a1eb617e81665ecf808.png)
 
 ## The copilot board - [Overview on EasyEDA](https://easyeda.com/arnaud.dessein/cessnacitationx_copilotboard)
 ![Copilot board](https://image.easyeda.com/histories/ffcce53339224ba8bd77f2dd7e9056c0.png)
