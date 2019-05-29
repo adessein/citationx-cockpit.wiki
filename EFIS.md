@@ -22,7 +22,7 @@ The second solution is to use two computer screens bought at my local dump shop.
 ### FGQCanvas
 [James Turner alias zakalawe](https://github.com/zakalawe) has developed a a standalone Qt program within the flightgear repository, that renders canvas. This program can be run on a separate computer, as long as it can connect to the computer running flightgear.
 
-I have subtreed FGQCanvas [here](../fgqcanvas).  
+I have subtreed FGQCanvas [here](../../fgqcanvas).  
 ### Cross-compiling FGQCanvas for Raspbian
 The problem is that FGQCanvas uses QWindow.setFlag which has been introduced in Qt 5.9. On the current Raspbian version (Stretch April 2019), only Qt 5.7 is available. It is therefore not possible to compile FGQCanvas on raspbian. I need to cross-compile it. I have actually contacted James Turner, who confired that he also did that, following [these instructions ](
 https://wiki.qt.io/RaspberryPi2EGLFS).
