@@ -23,7 +23,8 @@ Export to SVG after changing the view point normal to surface
 [Video Youtube](https://www.youtube.com/watch?v=lOii2AZyt2k)  
 
 ## STEP 3 - Fix and refine the drawing using Inkscape
-### Redraw the lines
+### Redraw the lines and adapt to the acual controls
+
 ### Use engraving font for texts
 The texts should be written using [the extension Hershey Text](https://www.evilmadscientist.com/2011/hershey-text-an-inkscape-extension-for-engraving-fonts/) with provide an engraving font.  
 To install the extension, I have not installed EggBot as suggested but :
@@ -43,19 +44,22 @@ Continuous line are often slip into several Polylines. It is good practice to jo
 ## STEP 7 - Generate GCODE  
 ## STEP 8 - Cut !
 
+# List of used controls
+For the press buttons that configure the MFD diaplys (under the radio controls), I have used [Black 14 X 14mm Square 2Pin Momentary 1NO SPST Mini Push Button Switch](https://www.ebay.com/itm/153318952686).  
+The vendor claims 14x14mm but I made a cutout of 13x13mm to make sure they do not move.  
+![Squared momentary push buttons on ebay](https://i.ebayimg.com/images/g/w~YAAOSwVcVcJM~Q/s-l300.jpg)
+
+On the same panel, there is a mini "joystick" button. For that one I have bought 2x [5 Way Momentary Push Button SMD SMT Mini Tactile Switch Thumb Joystick](https://www.ebay.com/itm/264112757766)  
+![5 Way Momentary Push Button SMD SMT Mini Tactile Switch Thumb Joystic](https://i.ebayimg.com/images/g/h-wAAOSwdiFcWcES/s-l500.jpg)
+
 
 # Panel dimensions
-I have measured using Inkscape 1403 x 452  mm  
-MDF panels of 1200x800x3 mm bought at Hjem og Fix (40 DKK)  
-The laser-cutter machine I can use can deal with 750x750 mm  
+I have measured using Inkscape : the dimention of the front panel appers to be approximately 1403x452  mm.  
+At the hardware shop, I could buy MDF panels of 1200x800x3 mm (5€ piece).  
+At my hacker space, a member has made a C02 laser cutter machine. It can panels no larger than 750x750 mm.  
+I have therefore decided to split the front pamel into 2 and attach them.  
 
-View texture Alt+Z  
-Front panels have an angle of 90+45 deg  
-118 mm * cos(45) = 83 mm (come forward by 8 cm)  
-
-Front+AP 140 x 40 cm  
-Board 140 x 11 cm  
-Seen from front 40 + 8cm  
+The control console (with all the buttons) comes forward with an angle of 45 deg, over 8 cm (it is 118 mm high).
 
 [[images/image5.png]]
 
