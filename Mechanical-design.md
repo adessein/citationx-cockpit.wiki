@@ -34,7 +34,7 @@ To install the extension, I have not installed EggBot as suggested but :
 
 In the screenshot below (from CamBam), *LH GEN* is written with Hershey Text but *RESET* and *Off* are not.  
 
-[[images/image14.png]]
+![](images/image14.png)
 
 ## STEP 4 - Export the modules into DXF files  
 ## STEP 5 - Fix and refine the drawings using Cambam  
@@ -42,12 +42,14 @@ Continuous line are often slip into several Polylines. It is good practice to jo
 ## STEP 6 - Prepare the machining  
 ## STEP 7 - Generate GCODE  
 ## STEP 8 - Cut !
+## Result
+![](images/IMG-20190207-WA0003.jpeg)
 
+# Controls
+According to my measurements, the the front panel measures 1403 x 452 mm. The command boards 1403 x 110 mm.  
+On my local DIY store, I could buy MDF panels with dimentions 1200x800x3 mm (5€)  
+At my hacker space, one of my friends has made [his own CO2 laser cutter machine](https://www.youtube.com/watch?v=SzknZ3EHMp4). He can load sheets no larger then than 750x750 mm.  
 
-# Panel dimensions
-I have measured using Inkscape 1403 x 452  mm  
-MDF panels of 1200x800x3 mm bought at Hjem og Fix (40 DKK)  
-The laser-cutter machine I can use can deal with 750x750 mm  
 
 View texture Alt+Z  
 Front panels have an angle of 90+45 deg  
@@ -57,6 +59,6 @@ Front+AP 140 x 40 cm
 Board 140 x 11 cm  
 Seen from front 40 + 8cm  
 
-[[images/image5.png]]
+![](images/image5.png)
 
 

@@ -10,10 +10,10 @@ There a plenty of small LCD screens on ebay. They cost approx. 20€ and have a 
 
 In conclusion, if I use these 7-inch LCD, the canvas will be (ridiculously) small and use only 2/3 of the screen. For me, it does not worth spending 100 € for that result.
 
-![7-inch LCD screen on ebay](https://i.ebayimg.com/images/g/M7IAAOSwa9dbutlt/s-l225.jpg)
+![7-inch LCD screen on ebay](images/s-l225.jpg)
 
-[[images/EFIS.png]]  
-*On this picture, the PFD are fullsize because diplayed by a computer screen, and the EICAS is smaller because rendered on a 7-inch LCD screen. ND displayed are not shown*
+![](images/EFIS.png)  
+*On this picture, the PFD are full-size because displayed by a computer screen, and the EICAS is smaller because rendered on a 7-inch LCD screen. ND displayed are not shown*
 
 ### Computer screen
 The second solution is to use two computer screens bought at my local dump shop. With their size, each can cover a PFD and a ND. For the EICAS in the middle, I will temporally opt for the 7-inch screen.
@@ -24,7 +24,6 @@ The second solution is to use two computer screens bought at my local dump shop.
 
 I have subtreed FGQCanvas [here](../../fgqcanvas).  
 ### Cross-compiling FGQCanvas for Raspbian
-The problem is that FGQCanvas uses QWindow.setFlag which has been introduced in Qt 5.9. On the current Raspbian version (Stretch April 2019), only Qt 5.7 is available. It is therefore not possible to compile FGQCanvas on raspbian. I need to cross-compile it. I have actually contacted James Turner, who confired that he also did that, following [these instructions ](
-https://wiki.qt.io/RaspberryPi2EGLFS).
+The problem is that FGQCanvas uses QWindow.setFlag which has been introduced in Qt 5.9. On the current Raspbian version (Stretch April 2019), only Qt 5.7 is available. It is therefore not possible to compile FGQCanvas on raspbian. I need to cross-compile it. I have actually contacted James Turner, who confirmed that he also did that, following [these instructions ](https://wiki.qt.io/RaspberryPi2EGLFS).
 
 Status : I am working on it.
