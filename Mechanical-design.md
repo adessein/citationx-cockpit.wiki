@@ -23,7 +23,8 @@ Export to SVG after changing the view point normal to surface
 [Video Youtube](https://www.youtube.com/watch?v=lOii2AZyt2k)  
 
 ## STEP 3 - Fix and refine the drawing using Inkscape
-### Redraw the lines
+### Redraw the lines and adapt to the acual controls
+
 ### Use engraving font for texts
 The texts should be written using [the extension Hershey Text](https://www.evilmadscientist.com/2011/hershey-text-an-inkscape-extension-for-engraving-fonts/) with provide an engraving font.  
 To install the extension, I have not installed EggBot as suggested but :
@@ -45,25 +46,29 @@ Continuous line are often slip into several Polylines. It is good practice to jo
 ## Result
 ![](images/IMG-20190207-WA0003.jpeg)
 
-# Overall dimensions
-According to my measurements, the the front panel measures 1403 x 452 mm. The command boards 1403 x 110 mm.  
-On my local DIY store, I could buy MDF panels with dimensions 1200x800x3 mm (5€)  
-At my hacker space, one of my friends has made [his own CO2 laser cutter machine](https://www.youtube.com/watch?v=SzknZ3EHMp4). He can load sheets no larger then than 750x750 mm.  
 
 
-View texture Alt+Z  
-Front panels have an angle of 90+45 deg  
-118 mm * cos(45) = 83 mm (come forward by 8 cm)  
 
-Front+AP 140 x 40 cm  
-Board 140 x 11 cm  
-Seen from front 40 + 8cm  
+# Panel dimensions
+I have measured using Inkscape : the dimention of the front panel appers to be approximately 1403x452  mm.  
+At the hardware shop, I could buy MDF panels of 1200x800x3 mm (5€ piece).  
+At my hacker space, a member has made a C02 laser cutter machine. It can panels no larger than 750x750 mm.  
+I have therefore decided to split the front pamel into 2 and attach them.  
+
+The control console (with all the buttons) comes forward with an angle of 45 deg, over 8 cm (it is 118 mm high).
 
 ![](images/image5.png)
 
-# Controls
-## Seven segment display
-In order to display the engine N1 and N2 speeds, I have bought 6x yellow 7-segment display (0.36" 7 Segment Display Tube 4-Bit LED TM1637 Module Red/Green/Blue/Yellow/White). The [7-segment block measures 30x14 mm](https://detail.1688.com/offer/558905007007.html) but [the size of the board is 40x24 mm](https://components101.com/displays/tm1637-grove-4-digit-display-module). Because of this constrain I had to increase the spacing between the displays.
+# List of used controls
+## Push buttons
+For the press buttons that configure the MFD diaplys (under the radio controls), I have used [Black 14 X 14mm Square 2Pin Momentary 1NO SPST Mini Push Button Switch](https://www.ebay.com/itm/153318952686).  
+The vendor claims 14x14mm but I made a cutout of 13x13mm to make sure they do not move.  
+![Squared momentary push buttons on ebay](images/s-l300.jpg)
+
+## 7-segments displays
+In order to display the engine N1 and N2 speeds, I have bought 6x yellow 7-segment display (0.36" 7 Segment Display Tube 4-Bit LED TM1637 Module Red/Green/Blue/Yellow/White).  
+The [7-segment block measures 30x14 mm](https://detail.1688.com/offer/558905007007.html) but [the size of the board is 40x24 mm](https://components101.com/displays/tm1637-grove-4-digit-display-module).
+Because of this constrain I had to increase the spacing between the displays.  
 
 ![7seg-engines](images/7seg-engines.png)
 ![Module TM1637](images/item_XL_25709278_43262978.jpg)
