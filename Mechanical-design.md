@@ -45,9 +45,9 @@ Continuous line are often slip into several Polylines. It is good practice to jo
 ## Result
 ![](images/IMG-20190207-WA0003.jpeg)
 
-# Controls
+# Overall dimensions
 According to my measurements, the the front panel measures 1403 x 452 mm. The command boards 1403 x 110 mm.  
-On my local DIY store, I could buy MDF panels with dimentions 1200x800x3 mm (5€)  
+On my local DIY store, I could buy MDF panels with dimensions 1200x800x3 mm (5€)  
 At my hacker space, one of my friends has made [his own CO2 laser cutter machine](https://www.youtube.com/watch?v=SzknZ3EHMp4). He can load sheets no larger then than 750x750 mm.  
 
 
@@ -61,4 +61,9 @@ Seen from front 40 + 8cm
 
 ![](images/image5.png)
 
+# Controls
+## Seven segment display
+In order to display the engine N1 and N2 speeds, I have bought 6x yellow 7-segment display (0.36" 7 Segment Display Tube 4-Bit LED TM1637 Module Red/Green/Blue/Yellow/White). The [7-segment block measures 30x14 mm](https://detail.1688.com/offer/558905007007.html) but [the size of the board is 40x24 mm](https://components101.com/displays/tm1637-grove-4-digit-display-module). Because of this constrain I had to increase the spacing between the displays.
 
+![7seg-engines](images/7seg-engines.png)
+![Module TM1637](images/item_XL_25709278_43262978.jpg)
