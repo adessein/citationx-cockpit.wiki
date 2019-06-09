@@ -23,7 +23,7 @@ Export to SVG after changing the view point normal to surface
 [Video Youtube](https://www.youtube.com/watch?v=lOii2AZyt2k)  
 
 ## STEP 3 - Fix and refine the drawing using Inkscape
-### Redraw the lines and adapt to the acual controls
+### Redraw the lines and adapt to the actual controls
 
 ### Use engraving font for texts
 The texts should be written using [the extension Hershey Text](https://www.evilmadscientist.com/2011/hershey-text-an-inkscape-extension-for-engraving-fonts/) with provide an engraving font.  
@@ -36,6 +36,9 @@ To install the extension, I have not installed EggBot as suggested but :
 In the screenshot below (from CamBam), *LH GEN* is written with Hershey Text but *RESET* and *Off* are not.  
 
 ![](images/image14.png)
+
+### Add holes for mounting modules on the front panel
+The different panels needs to be attached to the cockpit. I have decided to use M2 screws with a 3 mm head. I leave a clearance area of 1.5x diam around the hole (therefore 3 mm from the centre.
 
 ## STEP 4 - Export the modules into DXF files  
 ## STEP 5 - Fix and refine the drawings using Cambam  
@@ -60,15 +63,18 @@ The control console (with all the buttons) comes forward with an angle of 45 deg
 ![](images/image5.png)
 
 # List of used controls
-## Push buttons
-For the press buttons that configure the MFD diaplys (under the radio controls), I have used [Black 14 X 14mm Square 2Pin Momentary 1NO SPST Mini Push Button Switch](https://www.ebay.com/itm/153318952686).  
-The vendor claims 14x14mm but I made a cutout of 13x13mm to make sure they do not move.  
-![Squared momentary push buttons on ebay](images/s-l300.jpg)
+Original buttons and controls are almost impossible to find, and if they are they cost a fortune (check out [simparts.de](https://www.simparts.de/en/homecockpit/general-aviation-en.html) as an example). I have therefor decided to buy cheap, to buy on eBay. I spent some time trying to find the best matches, but has do make compromises. In this section I present the controls that I have bought and their purpose. 
 
-## 7-segments displays
-In order to display the engine N1 and N2 speeds, I have bought 6x yellow 7-segment display (0.36" 7 Segment Display Tube 4-Bit LED TM1637 Module Red/Green/Blue/Yellow/White).  
-The [7-segment block measures 30x14 mm](https://detail.1688.com/offer/558905007007.html) but [the size of the board is 40x24 mm](https://components101.com/displays/tm1637-grove-4-digit-display-module).
-Because of this constrain I had to increase the spacing between the displays.  
+What | Photo | Link | Used for | Notes
+---- | ----- | ---- | -------- | -----
+Square push buttons|![Squared momentary push buttons on ebay](images/s-l300.jpg)|[Black 14 X 14mm Square 2Pin Momentary 1NO SPST Mini Push Button Switch](https://www.ebay.com/itm/153318952686)| EICAS buttons, radio buttons, PFD/MFD configuration panels pilot and copilot sides)|The vendor claims 14x14mm but I made a cutout of 13x11mm to make sure they do not move.
+7-segments displays|![](images/s-l1600.jpg)|[0.36" 7 Segment Display Tube 4-Bit LED TM1637 Module Red/Green/Blue/Yellow/White](https://www.ebay.com/itm/163018693389)|Engine speeds|The [7-segment block measures 30x14 mm](https://detail.1688.com/offer/558905007007.html) but [the size of the board is 40x24 mm](https://components101.com/displays/tm1637-grove-4-digit-display-module). Because of this constrain I had to increase the spacing between the displays.  
+Mini-joystick button|![](images/001.jpg)|[5 Way Momentary Push Button SMD SMT Mini Tactile Switch Thumb Joystick](https://www.ebay.com/itm/264112757766)
+Slide potentiometer|![](images/002.jpg)|[10K Linear Slide Potentiometer Module Dual Output Arduino AVR Electronic Block](https://www.ebay.com/itm/232387110303)|Flaps control|Continuous, no notches: will have to make some my self. No motor, otherwise it is too expensive.
+Rotary encoder|![](images/003.jpg)|[KY-040 Rotary Encoder Module for Arduino AVR PIC NEW XJ](https://www.ebay.com/itm/183406488017)|CRS, HDG, any rotary that can be turned indefinitely|I2C
+Toggle button|![](images/004.jpg)|[15x 3 Pin 3 Position ON-OFF-ON SPDT Mini Latching Toggle Switch AC 125V/6A FU](https://www.ebay.com/itm/312536579444)|So many :)|
+Square latching button + LED|![](images/005.jpg)|[16mm Square Latching Push Button Switch Self-reset LED Light 5-Pins](https://www.ebay.com/itm/142971213806)|Master warning/caution + Engine start|Different colours needed
 
-![7seg-engines](images/7seg-engines.png)
-![Module TM1637](images/item_XL_25709278_43262978.jpg)
+
+
+
