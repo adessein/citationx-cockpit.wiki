@@ -117,6 +117,9 @@ The constant velocity mode is used for this project because the circles are defi
     2. Pockets (inside cuts)  
     3. Outer bounds  
 
+#### Useful tips
+As you will have to create engraving and profiling operations for every part you have, use the *copy* and *paste format* commands to change the parameters quickly.  
+Create a new part, a new machining operation and copy/paste the settings from another part. 
 
 ## STEP 7 - Generate GCODE  
  1. Click on each part, and select *Produce gcode*.  
